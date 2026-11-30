@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Zenriva — Deep Burgundy, Dusty Terracotta Rose & Soft Blush */
+  --color-primary: #641734;
+  --color-primary-dark: #3e0a1e;
+  --color-primary-deep: #4e1027;
+  --color-primary-hover: #7a1e41;
+  --color-primary-soft: #fdf2f4;
+
+  /* Warm Coral-Terracotta Accent */
+  --color-accent: #df816b;
+
+  /* Typography Colors */
+  --color-heading: #2d161e;
+  --color-text: #4f3a41;
+  --color-text-muted: #7c666d;
+
+  /* Crisp White & Soft Blush Surfaces */
+  --color-bg-main: #ffffff;
+  --color-bg-soft: #fcf4f5;
+  --color-card: #ffffff;
+  --color-border: #eddde0;
+  --color-shadow: rgba(92, 18, 46, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  scroll-padding-top: 96px;
+}
+
+body {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  overflow-x: clip;
+  position: relative;
+  color: var(--color-text);
+  background: var(--color-bg-main);
+  font-family: var(--font-site, system-ui, sans-serif);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.font-display-title {
+  font-family: var(--font-display-site, Georgia, serif);
+}
+
+.hero-surface {
+  background: linear-gradient(135deg, #fdf6f7 0%, #ffffff 55%, #faeff1 100%);
+}

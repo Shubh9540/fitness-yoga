@@ -1,0 +1,540 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Plus Jakarta Sans",
+      "displayFontFamily": "Cormorant Garamond"
+    },
+    "Footer": {
+      "logo": "/main logo/footer logo.webp",
+      "logoAlt": "Zenriva — Fitness & Yoga",
+      "description": "Yoga, fitness, and wellness for a stronger body, calmer mind, and a healthier, happier you.",
+      "quickLinksTitle": "Quick Links",
+      "quickLinks": [
+        {
+          "id": "fl-home",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "id": "fl-about",
+          "label": "About Us",
+          "href": "/#about"
+        },
+        {
+          "id": "fl-services",
+          "label": "Our Services",
+          "href": "/#classes"
+        },
+        {
+          "id": "fl-gallery",
+          "label": "Gallery",
+          "href": "/#gallery"
+        }
+      ],
+      "moreLinksTitle": "Quick Links",
+      "moreLinks": [
+        {
+          "id": "fl-why-us",
+          "label": "Why Choose Us",
+          "href": "/#why-us"
+        },
+        {
+          "id": "fl-testimonials",
+          "label": "Testimonials",
+          "href": "/#testimonials"
+        },
+        {
+          "id": "fl-faq",
+          "label": "FAQs",
+          "href": "/#faq"
+        },
+        {
+          "id": "fl-contact",
+          "label": "Contact Us",
+          "href": "/#contact"
+        }
+      ],
+      "contactInfoTitle": "Contact Info",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "address": "123 Main St, New York, NY, USA",
+      "socialLinks": [
+        {
+          "id": "soc-fb",
+          "platform": "facebook",
+          "label": "Facebook",
+          "href": "https://facebook.com"
+        },
+        {
+          "id": "soc-ig",
+          "platform": "instagram",
+          "label": "Instagram",
+          "href": "https://instagram.com"
+        },
+        {
+          "id": "soc-yt",
+          "platform": "youtube",
+          "label": "YouTube",
+          "href": "https://youtube.com"
+        },
+        {
+          "id": "soc-wa",
+          "platform": "whatsapp",
+          "label": "WhatsApp",
+          "href": "https://whatsapp.com"
+        }
+      ],
+      "followLabel": "Follow Us:",
+      "copyright": "© 2026 Zenriva Fitness & Yoga. All Rights Reserved.",
+      "poweredByPrefix": "Powered By",
+      "poweredByLabel": "Lestow",
+      "poweredByHref": "https://lestow.com/"
+    }
+  },
+  "categories": {
+    "Yoga": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "YogaHeader2": {
+              "logo": "/main logo/header logo.webp",
+              "logoAlt": "Zenriva — Fitness & Yoga",
+              "navLinks": [
+                {
+                  "id": "nav-home",
+                  "label": "Home",
+                  "href": "/"
+                },
+                {
+                  "id": "nav-practice",
+                  "label": "Practices",
+                  "href": "/#practice"
+                },
+                {
+                  "id": "nav-about",
+                  "label": "About Us",
+                  "href": "/#about"
+                },
+                {
+                  "id": "nav-services",
+                  "label": "Services",
+                  "href": "/#classes"
+                },
+                {
+                  "id": "nav-why-us",
+                  "label": "Why Choose Us",
+                  "href": "/#why-us"
+                },
+                {
+                  "id": "nav-testimonials",
+                  "label": "Testimonials",
+                  "href": "/#testimonials"
+                },
+                {
+                  "id": "nav-gallery",
+                  "label": "Gallery",
+                  "href": "/#gallery"
+                },
+                {
+                  "id": "nav-faq",
+                  "label": "Faqs",
+                  "href": "/#faq"
+                }
+              ],
+              "ctaLabel": "Contact Us",
+              "ctaHref": "/#contact",
+              "mobileMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "YogaHero2": {
+              "eyebrow": "ZENRIVA FITNESS & YOGA",
+              "titleLine1Prefix": "FITNESS",
+              "titleLine1Highlight": "&",
+              "titleLine2": "YOGA STUDIO",
+              "description": "Build Strength, Improve Flexibility and Find Inner Balance",
+              "image": "/hero/zenriva-hero-studio.webp",
+              "imageAlt": "Practitioners performing upward-facing dog yoga pose in Zenriva sunlit studio",
+              "flowerImage": "/hero/zenriva-hero-flower.webp",
+              "flowerImageAlt": "Botanical lotus flower illustration"
+            }
+          }
+        },
+        "Practice": {
+          "variants": {
+            "YogaPractice2": {
+              "eyebrow": "OUR YOGA STYLES",
+              "titlePrefix": "Explore Our",
+              "titleHighlight": "Yoga Practices",
+              "flowerImage": "/practice/zenriva-practice-flower.webp",
+              "flowerImageAlt": "Soft blush lotus petals illustration",
+              "items": [
+                {
+                  "id": "practice-hatha",
+                  "icon": "lotus",
+                  "title": "Hatha Yoga",
+                  "description": "Build strength, improve posture, and bring balance to your body and mind."
+                },
+                {
+                  "id": "practice-ashtanga",
+                  "icon": "meditation",
+                  "title": "Ashtanga Yoga",
+                  "description": "A dynamic practice that builds endurance, flexibility, and inner focus."
+                },
+                {
+                  "id": "practice-vinyasa",
+                  "icon": "sunrise",
+                  "title": "Vinyasa Yoga",
+                  "description": "A flowing sequence that connects breath with movement for energy and harmony."
+                },
+                {
+                  "id": "practice-restorative",
+                  "icon": "leaves",
+                  "title": "Restorative Yoga",
+                  "description": "A gentle, calming practice designed to reduce stress, relax, and rejuvenate."
+                }
+              ]
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "YogaAboutUs2": {
+              "eyebrow": "ABOUT US",
+              "brandPrefix": "ZENRIVA",
+              "leadText": "is more than just a",
+              "highlightText": "fitness and yoga",
+              "continuationText": "studio — it's a journey towards a healthier, calmer and more balanced life. We are here to inspire you through mindful movement, expert guidance and a supportive community, helping you achieve your wellness goals from within."
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "YogaWhyChooseUs2": {
+              "eyebrow": "WHY CHOOSE US",
+              "titlePrefix": "A Holistic Approach to Your",
+              "titleHighlight": "Wellness",
+              "description": "We offer more than just yoga classes — we create a supportive space for balance, strength, and inner growth.",
+              "items": [
+                {
+                  "id": "why-instructors",
+                  "icon": "lotus",
+                  "title": "Certified Instructors",
+                  "description": "Learn from experienced and passionate yoga experts."
+                },
+                {
+                  "id": "why-wellness",
+                  "icon": "leaf",
+                  "title": "Holistic Wellness",
+                  "description": "A complete mind, body, and spirit experience."
+                },
+                {
+                  "id": "why-levels",
+                  "icon": "users",
+                  "title": "All Levels Welcome",
+                  "description": "Programs for beginners to advanced practitioners."
+                },
+                {
+                  "id": "why-flexible",
+                  "icon": "calendar",
+                  "title": "Flexible Classes",
+                  "description": "Choose from a variety of schedules that fit your lifestyle."
+                }
+              ]
+            }
+          }
+        },
+        "Classes": {
+          "variants": {
+            "YogaClasses2": {
+              "eyebrow": "OUR CLASSES",
+              "titlePrefix": "Explore Our",
+              "titleHighlight": "Yoga Classes",
+              "prevLabel": "Previous classes",
+              "nextLabel": "Next classes",
+              "items": [
+                {
+                  "id": "class-hatha",
+                  "title": "Hatha Yoga",
+                  "image": "/classes/zenriva-class-hatha.webp",
+                  "imageAlt": "Practitioners seated in lotus pose during Hatha Yoga class"
+                },
+                {
+                  "id": "class-vinyasa",
+                  "title": "Vinyasa Yoga",
+                  "image": "/classes/zenriva-class-vinyasa-pose.webp",
+                  "imageAlt": "Woman performing flowing crescent lunge in Vinyasa Yoga"
+                },
+                {
+                  "id": "class-ashtanga",
+                  "title": "Ashtanga Yoga",
+                  "image": "/classes/zenriva-class-ashtanga.webp",
+                  "imageAlt": "Man practicing seated spinal twist in Ashtanga Yoga"
+                },
+                {
+                  "id": "class-restorative",
+                  "title": "Restorative Yoga",
+                  "image": "/classes/zenriva-class-restorative.webp",
+                  "imageAlt": "Woman relaxing in child pose during Restorative Yoga"
+                },
+                {
+                  "id": "class-power",
+                  "title": "Power Yoga",
+                  "image": "/classes/zenriva-class-power.webp",
+                  "imageAlt": "Practitioner holding strong warrior pose in Power Yoga"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "YogaTestimonials2": {
+              "eyebrow": "TESTIMONIALS",
+              "titlePrefix": "What Our Members",
+              "titleHighlight": "Say",
+              "description": "Real experiences from our yoga community, sharing their journey towards better health and balance.",
+              "prevLabel": "Previous testimonial",
+              "nextLabel": "Next testimonial",
+              "items": [
+                {
+                  "id": "test-priya",
+                  "quote": "The yoga classes here have truly transformed my lifestyle. I feel more energetic, focused, and balanced than ever before.",
+                  "authorName": "Priya Sharma",
+                  "authorSubtitle": "YOGA MEMBER",
+                  "avatar": "/testimonials/zenriva-member-priya.webp",
+                  "avatarAlt": "Priya Sharma yoga member portrait",
+                  "rating": 5
+                },
+                {
+                  "id": "test-rahul",
+                  "quote": "A calm and welcoming space with experienced instructors. Each session leaves me feeling refreshed, relaxed, and more connected within.",
+                  "authorName": "Rahul Mehta",
+                  "authorSubtitle": "YOGA MEMBER",
+                  "avatar": "/testimonials/zenriva-member-rahul.webp",
+                  "avatarAlt": "Rahul Mehta yoga member portrait",
+                  "rating": 5
+                },
+                {
+                  "id": "test-neha",
+                  "quote": "A wonderful experience! The instructors are supportive and knowledgeable, and the classes suit all levels perfectly.",
+                  "authorName": "Neha Kapoor",
+                  "authorSubtitle": "YOGA MEMBER",
+                  "avatar": "/testimonials/zenriva-member-neha.webp",
+                  "avatarAlt": "Neha Kapoor yoga member portrait",
+                  "rating": 5
+                },
+                {
+                  "id": "test-ananya",
+                  "quote": "Morning Vinyasa sessions at Zenriva completely improved my posture and flexibility while helping me manage daily stress.",
+                  "authorName": "Ananya Verma",
+                  "authorSubtitle": "YOGA MEMBER",
+                  "avatar": "/testimonials/zenriva-member-ananya.webp",
+                  "avatarAlt": "Ananya Verma yoga member portrait",
+                  "rating": 5
+                }
+              ]
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "YogaGallery2": {
+              "eyebrow": "GALLERY",
+              "titlePrefix": "Moments from Our",
+              "titleHighlight": "Yoga Journey",
+              "description": "A glimpse into our classes, retreats, and community experiences.",
+              "allTabId": "all",
+              "prevLabel": "Previous photo",
+              "nextLabel": "Next photo",
+              "closeLabel": "Close lightbox",
+              "tabs": [
+                {
+                  "id": "all",
+                  "label": "All"
+                },
+                {
+                  "id": "classes",
+                  "label": "Yoga Classes"
+                },
+                {
+                  "id": "workshops",
+                  "label": "Workshops"
+                },
+                {
+                  "id": "retreats",
+                  "label": "Retreats"
+                },
+                {
+                  "id": "events",
+                  "label": "Events"
+                }
+              ],
+              "items": [
+                {
+                  "id": "gal-1",
+                  "category": "classes",
+                  "image": "/gallery/zenriva-gallery-1.webp",
+                  "imageAlt": "Practitioner meditating peacefully on yoga mat",
+                  "featured": true
+                },
+                {
+                  "id": "gal-2",
+                  "category": "classes",
+                  "image": "/gallery/zenriva-gallery-2.webp",
+                  "imageAlt": "Bright modern yoga studio with mats"
+                },
+                {
+                  "id": "gal-3",
+                  "category": "workshops",
+                  "image": "/gallery/zenriva-gallery-3.webp",
+                  "imageAlt": "Instructor demonstrating advanced yoga posture"
+                },
+                {
+                  "id": "gal-4",
+                  "category": "workshops",
+                  "image": "/gallery/zenriva-gallery-4.webp",
+                  "imageAlt": "Mindfulness meditation session on yoga mat"
+                },
+                {
+                  "id": "gal-5",
+                  "category": "retreats",
+                  "image": "/gallery/zenriva-gallery-5.webp",
+                  "imageAlt": "Yoga mat with wooden blocks in studio"
+                },
+                {
+                  "id": "gal-6",
+                  "category": "retreats",
+                  "image": "/gallery/zenriva-gallery-6.webp",
+                  "imageAlt": "Outdoor sunset warrior yoga session"
+                },
+                {
+                  "id": "gal-7",
+                  "category": "events",
+                  "image": "/gallery/zenriva-gallery-7.webp",
+                  "imageAlt": "Community namaste prayer hands gathering"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "YogaFaq2": {
+              "eyebrow": "FAQs",
+              "titlePrefix": "Your Most Important Questions",
+              "titleHighlight": "Answered Here",
+              "items": [
+                {
+                  "id": "faq-1",
+                  "question": "Do I Need Prior Experience to Join?",
+                  "answer": "No prior experience is needed. Our classes are thoughtfully structured for all levels, with clear guidance and gentle modifications to help you build confidence at your own pace."
+                },
+                {
+                  "id": "faq-2",
+                  "question": "What Should I Bring to Class?",
+                  "answer": "A yoga mat, comfortable clothing, and water. We provide props like blocks and straps to support your practice. Our classes welcome beginners and experienced practitioners alike, with modifications offered for every level."
+                },
+                {
+                  "id": "faq-3",
+                  "question": "Are the Classes Suitable for Beginners?",
+                  "answer": "Yes, beginners are warmly welcomed in every session. Our certified instructors offer step-by-step posture alignment, breathing cues, and supportive options so you feel comfortable from day one."
+                },
+                {
+                  "id": "faq-4",
+                  "question": "Can I Join Online Classes?",
+                  "answer": "Yes, we offer live interactive online yoga sessions alongside our in-studio classes, making it easy to stay consistent with your practice from anywhere."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "YogaContact2": {
+              "eyebrow": "CONTACT US",
+              "titlePrefix": "Get in Touch",
+              "titleHighlight": "With Us",
+              "description": "Have a question, want to book a class, or need more information? We'd love to hear from you.",
+              "addressLabel": "Our Location",
+              "address": "123 Main St, New York, NY, USA",
+              "callLabel": "Call Us",
+              "phone": "+1 00000 00000",
+              "phoneHref": "tel:+10000000000",
+              "emailLabel": "Email Us",
+              "email": "info@xyz.com",
+              "emailHref": "mailto:info@xyz.com",
+              "hoursLabel": "Working Hours",
+              "hoursLine1": "Mon – Sat: 6:00 AM – 8:00 PM",
+              "hoursLine2": "Sun: 7:00 AM – 6:00 PM",
+              "formTitle": "Send Us a Message",
+              "namePlaceholder": "Your Name",
+              "emailPlaceholder": "Your Email",
+              "phonePlaceholder": "Your Phone",
+              "servicePlaceholder": "Select Service",
+              "serviceOptions": [
+                "Hatha Yoga",
+                "Vinyasa Yoga",
+                "Ashtanga Yoga",
+                "Restorative Yoga",
+                "Power Yoga"
+              ],
+              "messagePlaceholder": "Your Message",
+              "submitLabel": "Send Message",
+              "successTitle": "Message Sent Successfully",
+              "successMessage": "Thank you for reaching out to ZENRIVA. Our studio team will contact you shortly.",
+              "resetLabel": "Send Another Message"
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "YogaHero2"
+        },
+        {
+          "key": "Practice",
+          "component": "YogaPractice2"
+        },
+        {
+          "key": "AboutUs",
+          "component": "YogaAboutUs2"
+        },
+        {
+          "key": "Classes",
+          "component": "YogaClasses2"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "YogaWhyChooseUs2"
+        },
+        {
+          "key": "Testimonials",
+          "component": "YogaTestimonials2"
+        },
+        {
+          "key": "Gallery",
+          "component": "YogaGallery2"
+        },
+        {
+          "key": "Faq",
+          "component": "YogaFaq2"
+        },
+        {
+          "key": "Contact",
+          "component": "YogaContact2"
+        }
+      ]
+    }
+  }
+}
