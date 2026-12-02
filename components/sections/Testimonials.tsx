@@ -193,10 +193,10 @@ export function Testimonials({ data }: TestimonialsProps) {
                     type="button"
                     aria-label={`Slide ${snapIdx + 1}`}
                     onClick={() => emblaApi?.scrollTo(snapIdx)}
-                    className={`rounded-full transition-all ${
+                    className={`rounded-full transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] ${
                       selectedIndex === snapIdx
                         ? 'w-3 h-3 bg-[var(--color-primary)]'
-                        : 'w-2.5 h-2.5 bg-[var(--color-accent)]/40 hover:bg-[var(--color-accent)]'
+                        : 'w-2.5 h-2.5 bg-[var(--color-accent)] opacity-40 hover:opacity-80'
                     }`}
                   />
                 ))}

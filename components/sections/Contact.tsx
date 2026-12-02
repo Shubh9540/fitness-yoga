@@ -1,8 +1,9 @@
 'use client';
 
-import { FormEvent, useState } from 'react';
+import { FormEvent, useEffect, useRef, useState } from 'react';
 import {
   FiArrowRight,
+  FiCheck,
   FiCheckCircle,
   FiChevronDown,
   FiClock,
@@ -23,11 +24,34 @@ export function Contact({ data }: ContactProps) {
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');
   const [service, setService] = useState('');
+  const [serviceOpen, setServiceOpen] = useState(false);
   const [message, setMessage] = useState('');
   const [submitted, setSubmitted] = useState(false);
+  const dropdownRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const handleOutsideClick = (e: MouseEvent) => {
+      if (
+        dropdownRef.current &&
+        !dropdownRef.current.contains(e.target as Node)
+      ) {
+        setServiceOpen(false);
+      }
+    };
+    const handleEscape = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setServiceOpen(false);
+    };
+    document.addEventListener('mousedown', handleOutsideClick);
+    document.addEventListener('keydown', handleEscape);
+    return () => {
+      document.removeEventListener('mousedown', handleOutsideClick);
+      document.removeEventListener('keydown', handleEscape);
+    };
+  }, []);
 
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    setServiceOpen(false);
     setSubmitted(true);
   };
 
@@ -36,6 +60,7 @@ export function Contact({ data }: ContactProps) {
     setEmail('');
     setPhone('');
     setService('');
+    setServiceOpen(false);
     setMessage('');
     setSubmitted(false);
   };
@@ -214,38 +239,81 @@ export function Contact({ data }: ContactProps) {
                       />
                     </label>
 
-                    {/* Select Service */}
-                    <div className="relative bg-white rounded-xl border border-[var(--color-border)] px-4 py-3 flex items-center gap-3 focus-within:border-[var(--color-accent)] transition-colors">
-                      <svg
-                        aria-hidden="true"
-                        viewBox="0 0 24 24"
-                        className="w-[18px] h-[18px] text-[var(--color-accent)] shrink-0"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="1.7"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
+                    {/* Select Service Custom Dropdown */}
+                    <div ref={dropdownRef} className="relative">
+                      <button
+                        type="button"
+                        aria-haspopup="listbox"
+                        aria-expanded={serviceOpen}
+                        onClick={() => setServiceOpen((prev) => !prev)}
+                        className={`w-full bg-white rounded-xl border px-4 py-3 flex items-center gap-3 text-left transition-colors ${
+                          serviceOpen
+                            ? 'border-[var(--color-accent)]'
+                            : 'border-[var(--color-border)] hover:border-[var(--color-accent)]/70'
+                        }`}
                       >
-                        <path d="M12 5c-2 2.5-3 5.2-3 7.5 0 1.8 1.3 3.3 3 3.8 1.7-.5 3-2 3-3.8 0-2.3-1-5-3-7.5z" />
-                        <path d="M9 13.5c-2.5-1.4-3.8-3.5-3.6-6.2 2.3.7 3.9 2.2 4.6 4.2" />
-                        <path d="M15 13.5c2.5-1.4 3.8-3.5 3.6-6.2-2.3.7-3.9 2.2-4.6 4.2" />
-                      </svg>
-                      <select
-                        value={service}
-                        onChange={(e) => setService(e.target.value)}
-                        className="w-full appearance-none bg-transparent text-sm text-[var(--color-heading)] focus:outline-none pr-5 cursor-pointer"
-                      >
-                        <option value="">{data.servicePlaceholder}</option>
-                        {data.serviceOptions.map((opt, idx) => (
-                          <option key={`${opt}-${idx}`} value={opt}>
-                            {opt}
-                          </option>
-                        ))}
-                      </select>
-                      <FiChevronDown
-                        size={16}
-                        className="text-[var(--color-heading)] pointer-events-none shrink-0"
-                      />
+                        <svg
+                          aria-hidden="true"
+                          viewBox="0 0 24 24"
+                          className="w-[18px] h-[18px] text-[var(--color-accent)] shrink-0"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="1.7"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                        >
+                          <path d="M12 5c-2 2.5-3 5.2-3 7.5 0 1.8 1.3 3.3 3 3.8 1.7-.5 3-2 3-3.8 0-2.3-1-5-3-7.5z" />
+                          <path d="M9 13.5c-2.5-1.4-3.8-3.5-3.6-6.2 2.3.7 3.9 2.2 4.6 4.2" />
+                          <path d="M15 13.5c2.5-1.4 3.8-3.5 3.6-6.2-2.3.7-3.9 2.2-4.6 4.2" />
+                        </svg>
+                        <span
+                          className={`flex-1 text-sm truncate ${
+                            service
+                              ? 'text-[var(--color-heading)]'
+                              : 'text-[var(--color-text-muted)]'
+                          }`}
+                        >
+                          {service || data.servicePlaceholder}
+                        </span>
+                        <FiChevronDown
+                          size={16}
+                          className={`text-[var(--color-heading)] shrink-0 transition-transform duration-200 ${
+                            serviceOpen ? 'rotate-180' : ''
+                          }`}
+                        />
+                      </button>
+
+                      {serviceOpen && (
+                        <ul
+                          role="listbox"
+                          className="absolute left-0 right-0 top-full mt-1.5 z-30 bg-white rounded-xl border border-[var(--color-border)] shadow-lg py-1.5 max-h-60 overflow-y-auto"
+                        >
+                          {data.serviceOptions.map((opt, idx) => {
+                            const isSelected = service === opt;
+                            return (
+                              <li key={`${opt}-${idx}`}>
+                                <button
+                                  type="button"
+                                  role="option"
+                                  aria-selected={isSelected}
+                                  onClick={() => {
+                                    setService(opt);
+                                    setServiceOpen(false);
+                                  }}
+                                  className={`w-full px-4 py-2.5 text-sm text-left flex items-center justify-between gap-2 transition-colors ${
+                                    isSelected
+                                      ? 'bg-[var(--color-primary)] text-white font-medium'
+                                      : 'text-[var(--color-heading)] hover:bg-[var(--color-primary-soft)]'
+                                  }`}
+                                >
+                                  <span>{opt}</span>
+                                  {isSelected && <FiCheck size={15} className="shrink-0" />}
+                                </button>
+                              </li>
+                            );
+                          })}
+                        </ul>
+                      )}
                     </div>
                   </div>
 
